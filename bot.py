@@ -36,10 +36,10 @@ numbers_ranges_ref = db.reference('numbers_ranges')
 seen_sms_ref = db.reference('seen_sms')
 
 # Telegram bot setup
-BOT_TOKEN = "8575184957:AAEZ4Wz-NQDQVc2SNqjpjmhlU56sMsVRih0"
-CHAT_ID = "-1002621856407"
-ADMIN_CHAT_ID = "-1002621856407"
-ADMIN_USER_IDS = [7008926454]
+BOT_TOKEN = "8073903913:AAEzVlCNlr-fnjQfOukl3sBdwvnJqepjYAY"
+CHAT_ID = "-1003868394296"
+ADMIN_CHAT_ID = "-1003868394296"
+ADMIN_USER_IDS = [7013727523]
 ADMINS_FILE = "admins.json"
 bot = telegram.Bot(token=BOT_TOKEN)
 
@@ -48,8 +48,8 @@ LOGIN_URL = "https://www.ivasms.com/login"
 SMS_LIST_URL = "https://www.ivasms.com/portal/sms/received/getsms/number"
 SMS_DETAILS_URL = "https://www.ivasms.com/portal/sms/received/getsms/number/sms"
 RETURN_ALL_URL = "https://www.ivasms.com/portal/numbers/return/allnumber/bluck"
-EMAIL = "ninjaxxdenki@gmail.com"
-PASSWORD = "denkidev4"
+EMAIL = "ryder261649@maillii.website"
+PASSWORD = "OMU BABY890"
 
 # SMS headers
 SMS_HEADERS = {
